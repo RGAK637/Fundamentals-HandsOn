@@ -18,7 +18,7 @@ Type the following Docker commands:
 
     docker container exec -it  webserver bash  
 
-Exit by typing
+## Exit by typing
 
     exit
 
