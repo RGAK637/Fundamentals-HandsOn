@@ -26,6 +26,10 @@ Exit by typing
 
     docker stop webserver
 
+## Start the container
+
+    docker start webserver
+
 ## Remove the container from memory
 
     docker rm webserver
